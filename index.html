@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liam's Birthday!</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="cards">
+    <!-- First sheet -->
+    <div class="card card-front" id="frontCard">
+      <p>Happy Birthday Yam!!</p>
+      <div class="cake">
+        <div class="candle"><div class="flame"></div></div>
+        <div class="layer top"></div>
+        <div class="layer middle"></div>
+        <div class="layer bottom"></div>
+      </div>
+    </div>
+
+    <!-- Second sheet -->
+    <div class="card card-back" id="backCard">
+      <p>Surpriseee! (Baka maging web dev na ata BFF mo haha) 
+        Sakit ng ulo ko dito, dapat hbd nalang talaga, 
+        btw <span>Happy Birthday, Yam!</span> 🎂 More bardagulan, chikahan, tapos libre mo nako! 
+        Ps. Alam kong pangit ka dito, pangit ka talaga haha :P
+        
+      </p>
+      <img src="liam.jpg" alt="Our Picture" class="photo">
+    </div>
+  </div>
+
+  <button id="revealBtn">Open Card</button>
+<script>
+  const frontCard = document.getElementById("frontCard");
+  const backCard = document.getElementById("backCard");
+  const btn = document.getElementById("revealBtn");
+
+  btn.addEventListener("click", () => {
+    // toggle both cards
+    frontCard.classList.toggle("removed");
+    backCard.classList.toggle("show");
+
+    // change button text
+    if (frontCard.classList.contains("removed")) {
+      btn.textContent = "Close Card";
+    } else {
+      btn.textContent = "Open Card";
+    }
+  });
+</script>
+
+</body>
+</html>
